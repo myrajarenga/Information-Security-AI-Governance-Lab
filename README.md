@@ -6,6 +6,8 @@ I created a fictional organization called Mwangaza Research to use as the case s
 
 Mwangaza Research collects research participant information, uses cloud services, has remote employees, works with third-party vendors, and uses AI tools as part of its work.
 
+https://www.youtube.com/watch?v=uBSDGZOgqtw
+
 ## The Scenario
 
 I created a security scenario where a researcher accidentally uploads research participant information to an unapproved public AI tool.
